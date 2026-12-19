@@ -1,4 +1,5 @@
 // Exact finite checks for n = 7. Uses only the standard library and no input files.
+// These exclusions concern extra restrictions. For a CRB solution, run verify_crb.py --n 7.
 // Build: c++ -std=c++17 -O3 verify_seven.cpp -o verify_seven
 // Run:   ./verify_seven
 // Peak memory is about 270 MiB. All Walsh sums are signed integers.
