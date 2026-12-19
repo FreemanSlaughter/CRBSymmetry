@@ -10,9 +10,9 @@
   starts at n = 3. A single argument selects one value of n. The largest
   case uses about 270 MiB. No input files or external libraries are needed.
 
-  The polynomial is expanded from the three sums in Goodell and Slaughter,
-  Definition 3.1, with G = Z/qZ and C = {1}. We check the paired-coordinate
-  expression in the paper independently, then compute every Walsh coefficient
+  Section VII-A gives the three sums P, Q, R. We expand them for C = {1},
+  check the paired-coordinate formula independently on inputs of weight at
+  most three, then compute every Walsh coefficient
   from the original ANF. The computation uses no slope or bentness assumption.
 */
 #include <algorithm>

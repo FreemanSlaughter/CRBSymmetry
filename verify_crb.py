@@ -1,4 +1,4 @@
-"""Generate and verify the cyclic Goodell--Slaughter construction (Section VII).
+"""Generate and verify the cyclic construction (Section VII).
 
 Usage: python3 verify_crb.py [--n N] [--export functions.json]
 Python 3.10+, standard library. Variable indices are one-based:
@@ -30,7 +30,7 @@ def image(f, q, k, swap=False, shift=0):
 
 
 def cayley(q, C):
-    """Expand the three sums P, Q, R from Goodell and Slaughter, Definition 3.1."""
+    """Expand the three sums P, Q, R from Section VII-A."""
     C = set(C)
     require(q >= 3 and q % 2 == 1, "q must be odd and at least 3")
     require(C <= set(range(1, q)) and len(C) % 2 == 1, "Invalid connection set")
